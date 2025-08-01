@@ -1,0 +1,47 @@
+.header {
+  margin: 2rem 10%;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #f8d3e0;
+}
+
+.logo {
+  font-size: 2rem;
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #7bc4e7;
+  color: #2e7fb7;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.actions button:hover {
+  background-color: #4ba1d4;
+}
+
+.actions button[type='button'] {
+  background-color: transparent;
+  color: inherit;
+}
+
+.actions button[type='button']:hover {
+  color: #7bc4e7;
+}
